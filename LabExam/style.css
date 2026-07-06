@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #ffffff;
+    color: #222;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.navbar {
+    background: #ffffff;
+    padding: 16px 20px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.navbar h2 {
+    color: #111;
+    font-size: 20px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border: 1px solid #eee;
+}
+
+/* Wide container for full-width tables or large data views */
+.container.wide {
+    max-width: 1200px;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.container h3 {
+    color: #111;
+    margin-bottom: 12px;
+    font-size: 18px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+/* Login Form Styling */
+.container {
+    max-width: 400px;
+}
+
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="number"],
+input[type="email"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #999;
+}
+
+/* Button Styling (neutral) */
+button,
+.btn-primary,
+.btn-logout,
+.btn-delete {
+    padding: 8px 14px;
+    background: #fff;
+    color: #222;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover,
+.btn-primary:hover,
+.btn-logout:hover,
+.btn-delete:hover {
+    background: #fafafa;
+}
+
+.btn-delete {
+    padding: 6px 10px;
+    font-size: 12px;
+}
+
+/* Form Groups */
+.form-container {
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #111;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+}
+
+/* Messages (neutral) */
+.error {
+    background: #fff;
+    color: #111;
+    padding: 10px 12px;
+    border: 1px solid #e0a0a0;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.success {
+    background: #fff;
+    color: #111;
+    padding: 10px 12px;
+    border: 1px solid #a0cfa0;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+/* Table Styling */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+table thead {
+    background: #f6f6f6;
+    color: #222;
+}
+
+table th {
+    padding: 10px;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 1px solid #eee;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+table tbody tr:hover {
+    background: #fafafa;
+}
+
+table tbody tr:nth-child(even) {
+    background: #fff;
+}
+
+/* Back to Dashboard Link */
+a {
+    color: #000;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    table th,
+    table td {
+        padding: 8px;
+    }
+}
